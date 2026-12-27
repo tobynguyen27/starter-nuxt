@@ -12,8 +12,8 @@ importers:
         specifier: 1.0.0-rc.4
         version: 1.0.0-rc.4(arktype@2.2.9)
       '@arkenv/nuxt':
-        specifier: 1.0.0-rc.5
-        version: 1.0.0-rc.5(@arkenv/core@1.0.0-rc.4(arktype@2.2.9))(arktype@2.2.9)(nitropack@2.13.5(oxc-parser@0.153.0)(rolldown@1.2.16)(srvx@1.0.8)(supports-color@10.2.2)(vite@8.3.5(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))(webpack@5.112.2(cssnano@9.9.0(postcss@8.5.32))(esbuild@0.28.2)(lightningcss@1.33.0)(postcss@8.5.32)(sharp@0.35.5(@types/node@26.6.6))))(nuxt@4.6.3(38b6ce57a41e2120eb74b6f184b0fea5))
+        specifier: 1.0.3
+        version: 1.0.3(@arkenv/core@1.0.0-rc.4(arktype@2.2.9))(arktype@2.2.9)(nitropack@2.13.5(oxc-parser@0.153.0)(rolldown@1.2.16)(srvx@1.0.8)(supports-color@10.2.2)(vite@8.3.5(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))(webpack@5.112.2(cssnano@9.9.0(postcss@8.5.32))(esbuild@0.28.2)(lightningcss@1.33.0)(postcss@8.5.32)(sharp@0.35.5(@types/node@26.6.6))))(nuxt@4.6.3(38b6ce57a41e2120eb74b6f184b0fea5))
       '@nuxt/a11y':
         specifier: 1.0.0-alpha.1
         version: 1.0.0-alpha.1(@nuxt/schema@4.6.3)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.1)(jiti@2.7.0)(magic-string@1.4.5)(mlly@1.8.2)(oxc-parser@0.153.0)(rolldown@1.2.16)(unplugin@3.7.0(esbuild@0.28.2)(rolldown@1.2.16)(rollup@4.67.4)(vite@8.3.5(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))(webpack@5.112.2(cssnano@9.9.0(postcss@8.5.32))(esbuild@0.28.2)(lightningcss@1.33.0)(postcss@8.5.32)(sharp@0.35.5(@types/node@26.6.6))))(vite@8.3.5(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))
@@ -178,20 +178,20 @@ packages:
   '@ark/util@0.56.8':
     resolution: {integrity: sha512-XLiQyGfpJcws1zCtp2Cva8s1oheCdFn1Rt6JSyC4NnkDrpwCJnlaiawuuOc1Z97vMH+jEzW5vyyf0xOju5wUQA==}
 
-  '@arkenv/build@1.0.0-rc.4':
-    resolution: {integrity: sha512-M1/OPi9t9SwbheH/v56KkxwTdROyR8ioNT0PrFAdJlUnXYWf6ZImdRfE51Zc7L7plpI3G94i+AR5Buw7XEWFCg==}
+  '@arkenv/build@1.0.0':
+    resolution: {integrity: sha512-9KaKfi8QHQwLg+LIgjKWbKeKc5QXnVzftB6G/wYtNvUrg6M6nTi4SAg4k91uUUpsalHHi+itTOk9hFkau4FX4g==}
 
   '@arkenv/core@1.0.0-rc.4':
     resolution: {integrity: sha512-KO87DcYqWq1MJEDAx10Mtki9wzeUUeKDDiDhCbU9sp5Zg2U2VxyZcPXd1dv/T55i6gGo0Y9iYni/ksm0kLL6MA==}
     peerDependencies:
       arktype: ^2.1.22
 
-  '@arkenv/nuxt@1.0.0-rc.5':
-    resolution: {integrity: sha512-H3g2gy+UreK4LjFCvEXHpmzQ/EBP4AgoVieCb4YU+X5Pc8/PVjdlMfsVRUmI0JeJME8/cp1YfDo6BbM2S4662w==}
+  '@arkenv/nuxt@1.0.3':
+    resolution: {integrity: sha512-rX4vQh5xkb8ejk3Nvm77zsKoZ1lJivnzu5ygtoSTdz/qlF2EkvID6bKjzqYy/KO2irbSLEheqUrVbYwEX+Fnog==}
     peerDependencies:
       '@arkenv/core': ^1.0.0-0
       '@arkenv/standard': ^1.0.0-0
-      arktype: ^2.1.22
+      arktype: ^2.1.22 || ^3.0.0
       nitropack: ^2.0.0
       nuxt: ^3.0.0 || ^4.0.0-0
     peerDependenciesMeta:
@@ -2981,12 +2981,12 @@ packages:
   character-entities@2.0.2:
     resolution: {integrity: sha512-shx7oQ0Awen/BRIdkjkvz54PnEEI/EjwXDSIZp86/KKdbafHh1Df/RYGBhn4hbe2+uKC9FnT5UCEdyPz3ai9hQ==}
 
-  chokidar@4.0.3:
-    resolution: {integrity: sha512-Qgzu8kfBvo+cA4962jnP1KkS6Dop5NS6g7R5LFYJr4b8Ub94PPQXUksCw9PvXoeXPRRddRNC5C1JQUR2SMGtnA==}
-    engines: {node: '>= 14.16.0'}
-
   chokidar@5.0.0:
     resolution: {integrity: sha512-TQMmc3w+5AxjpL8iIiwebF73dRDF4fBIieAqGn9RGCWaEVwQ6Fb2cGe31Yns0RRIzii5goJ1Y7xbMwo1TxMplw==}
+    engines: {node: '>= 20.19.0'}
+
+  chokidar@6.0.1:
+    resolution: {integrity: sha512-DdCUGv60+pqzfkIoaZhg1n+tbyRB7BpSoBgcTX0d+rIVjrOqOC0VjBjkqMN207DzuCyzSpKOS4rqNCTS7VMCpA==}
     engines: {node: '>= 20.19.0'}
 
   chownr@3.0.0:
@@ -3870,6 +3870,7 @@ packages:
   glob@13.0.6:
     resolution: {integrity: sha512-Wjlyrolmm8uDpm/ogGyXZXb1Z+Ca2B8NbJwqBVg0axK9GbBeoS7yGV6vjXnYdGm6X53iehEuxxbyiKp8QmN4Vw==}
     engines: {node: 18 || 20 || >=22}
+    deprecated: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
 
   global-directory@4.0.1:
     resolution: {integrity: sha512-wHTUcDUoZ1H5/0iVqEudYW4/kAlN5cZ3j/bXn0Dpbizl9iaUVeWSHqiOjsgk6OW2bkLclbBjzewBz6weQ1zA2Q==}
@@ -5222,10 +5223,6 @@ packages:
   readdir-glob@1.1.3:
     resolution: {integrity: sha512-v05I2k7xN8zXvPD9N+z/uhXPaj0sUFCe2rcWZIpBsqxfP7xXFQ0tipAd/wjj1YxWyWtUS5IDJpOG82JKt2EAVA==}
 
-  readdirp@4.1.2:
-    resolution: {integrity: sha512-GDhwkLfywWL2s6vEjyhri+eXmfH6j1L7JE27WhqLeYzoh/A3DBaYGEj2H/HFZCn/kMfim73FXxEJTw06WtxQwg==}
-    engines: {node: '>= 14.18.0'}
-
   readdirp@5.1.1:
     resolution: {integrity: sha512-Kko+Y5XQ6fM+Ce3dq3m9YGxnacYZYl9cA1wZjaF3Vbry2L3i1qVg8+CAgNPsXRArPMUMCaOR7oa9Nqntc43JKA==}
     engines: {node: '>= 20.19.0'}
@@ -6357,18 +6354,18 @@ snapshots:
 
   '@ark/util@0.56.8': {}
 
-  '@arkenv/build@1.0.0-rc.4':
+  '@arkenv/build@1.0.0':
     dependencies:
-      chokidar: 4.0.3
+      chokidar: 6.0.1
       jiti: 2.7.0
 
   '@arkenv/core@1.0.0-rc.4(arktype@2.2.9)':
     dependencies:
       arktype: 2.2.9
 
-  '@arkenv/nuxt@1.0.0-rc.5(@arkenv/core@1.0.0-rc.4(arktype@2.2.9))(arktype@2.2.9)(nitropack@2.13.5(oxc-parser@0.153.0)(rolldown@1.2.16)(srvx@1.0.8)(supports-color@10.2.2)(vite@8.3.5(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))(webpack@5.112.2(cssnano@9.9.0(postcss@8.5.32))(esbuild@0.28.2)(lightningcss@1.33.0)(postcss@8.5.32)(sharp@0.35.5(@types/node@26.6.6))))(nuxt@4.6.3(38b6ce57a41e2120eb74b6f184b0fea5))':
+  '@arkenv/nuxt@1.0.3(@arkenv/core@1.0.0-rc.4(arktype@2.2.9))(arktype@2.2.9)(nitropack@2.13.5(oxc-parser@0.153.0)(rolldown@1.2.16)(srvx@1.0.8)(supports-color@10.2.2)(vite@8.3.5(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))(webpack@5.112.2(cssnano@9.9.0(postcss@8.5.32))(esbuild@0.28.2)(lightningcss@1.33.0)(postcss@8.5.32)(sharp@0.35.5(@types/node@26.6.6))))(nuxt@4.6.3(38b6ce57a41e2120eb74b6f184b0fea5))':
     dependencies:
-      '@arkenv/build': 1.0.0-rc.4
+      '@arkenv/build': 1.0.0
       jiti: 2.7.0
       nuxt: 4.6.3(38b6ce57a41e2120eb74b6f184b0fea5)
     optionalDependencies:
@@ -9653,11 +9650,11 @@ snapshots:
 
   character-entities@2.0.2: {}
 
-  chokidar@4.0.3:
-    dependencies:
-      readdirp: 4.1.2
-
   chokidar@5.0.0:
+    dependencies:
+      readdirp: 5.1.1
+
+  chokidar@6.0.1:
     dependencies:
       readdirp: 5.1.1
 
@@ -12475,8 +12472,6 @@ snapshots:
   readdir-glob@1.1.3:
     dependencies:
       minimatch: 5.1.9
-
-  readdirp@4.1.2: {}
 
   readdirp@5.1.1: {}
 
