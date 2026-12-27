@@ -9,11 +9,11 @@ importers:
   .:
     dependencies:
       '@arkenv/core':
-        specifier: 1.0.0-rc.4
-        version: 1.0.0-rc.4(arktype@2.2.9)
+        specifier: 1.0.4
+        version: 1.0.4(arktype@2.2.9)
       '@arkenv/nuxt':
         specifier: 1.0.0-rc.5
-        version: 1.0.0-rc.5(@arkenv/core@1.0.0-rc.4(arktype@2.2.9))(arktype@2.2.9)(nitropack@2.13.5(oxc-parser@0.153.0)(rolldown@1.2.16)(srvx@1.0.8)(supports-color@10.2.2)(vite@8.3.5(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))(webpack@5.112.2(cssnano@9.9.0(postcss@8.5.32))(esbuild@0.28.2)(lightningcss@1.33.0)(postcss@8.5.32)(sharp@0.35.5(@types/node@26.6.6))))(nuxt@4.6.3(38b6ce57a41e2120eb74b6f184b0fea5))
+        version: 1.0.0-rc.5(@arkenv/core@1.0.4(arktype@2.2.9))(arktype@2.2.9)(nitropack@2.13.5(oxc-parser@0.153.0)(rolldown@1.2.16)(srvx@1.0.8)(supports-color@10.2.2)(vite@8.3.5(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))(webpack@5.112.2(cssnano@9.9.0(postcss@8.5.32))(esbuild@0.28.2)(lightningcss@1.33.0)(postcss@8.5.32)(sharp@0.35.5(@types/node@26.6.6))))(nuxt@4.6.3(38b6ce57a41e2120eb74b6f184b0fea5))
       '@nuxt/a11y':
         specifier: 1.0.0-alpha.1
         version: 1.0.0-alpha.1(@nuxt/schema@4.6.3)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.1)(jiti@2.7.0)(magic-string@1.4.5)(mlly@1.8.2)(oxc-parser@0.153.0)(rolldown@1.2.16)(unplugin@3.7.0(esbuild@0.28.2)(rolldown@1.2.16)(rollup@4.67.4)(vite@8.3.5(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))(webpack@5.112.2(cssnano@9.9.0(postcss@8.5.32))(esbuild@0.28.2)(lightningcss@1.33.0)(postcss@8.5.32)(sharp@0.35.5(@types/node@26.6.6))))(vite@8.3.5(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))
@@ -181,10 +181,10 @@ packages:
   '@arkenv/build@1.0.0-rc.4':
     resolution: {integrity: sha512-M1/OPi9t9SwbheH/v56KkxwTdROyR8ioNT0PrFAdJlUnXYWf6ZImdRfE51Zc7L7plpI3G94i+AR5Buw7XEWFCg==}
 
-  '@arkenv/core@1.0.0-rc.4':
-    resolution: {integrity: sha512-KO87DcYqWq1MJEDAx10Mtki9wzeUUeKDDiDhCbU9sp5Zg2U2VxyZcPXd1dv/T55i6gGo0Y9iYni/ksm0kLL6MA==}
+  '@arkenv/core@1.0.4':
+    resolution: {integrity: sha512-o1O5ha7tLBUzjGRL1SmXkWXzYcYGmcqv1Ryyyq5lMWetDMh6IKZ+u8ghxipPIMyuTxhrlgkINJKdFJKb5YHmtw==}
     peerDependencies:
-      arktype: ^2.1.22
+      arktype: ^2.1.22 || ^3.0.0
 
   '@arkenv/nuxt@1.0.0-rc.5':
     resolution: {integrity: sha512-H3g2gy+UreK4LjFCvEXHpmzQ/EBP4AgoVieCb4YU+X5Pc8/PVjdlMfsVRUmI0JeJME8/cp1YfDo6BbM2S4662w==}
@@ -3870,6 +3870,7 @@ packages:
   glob@13.0.6:
     resolution: {integrity: sha512-Wjlyrolmm8uDpm/ogGyXZXb1Z+Ca2B8NbJwqBVg0axK9GbBeoS7yGV6vjXnYdGm6X53iehEuxxbyiKp8QmN4Vw==}
     engines: {node: 18 || 20 || >=22}
+    deprecated: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
 
   global-directory@4.0.1:
     resolution: {integrity: sha512-wHTUcDUoZ1H5/0iVqEudYW4/kAlN5cZ3j/bXn0Dpbizl9iaUVeWSHqiOjsgk6OW2bkLclbBjzewBz6weQ1zA2Q==}
@@ -6362,17 +6363,17 @@ snapshots:
       chokidar: 4.0.3
       jiti: 2.7.0
 
-  '@arkenv/core@1.0.0-rc.4(arktype@2.2.9)':
+  '@arkenv/core@1.0.4(arktype@2.2.9)':
     dependencies:
       arktype: 2.2.9
 
-  '@arkenv/nuxt@1.0.0-rc.5(@arkenv/core@1.0.0-rc.4(arktype@2.2.9))(arktype@2.2.9)(nitropack@2.13.5(oxc-parser@0.153.0)(rolldown@1.2.16)(srvx@1.0.8)(supports-color@10.2.2)(vite@8.3.5(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))(webpack@5.112.2(cssnano@9.9.0(postcss@8.5.32))(esbuild@0.28.2)(lightningcss@1.33.0)(postcss@8.5.32)(sharp@0.35.5(@types/node@26.6.6))))(nuxt@4.6.3(38b6ce57a41e2120eb74b6f184b0fea5))':
+  '@arkenv/nuxt@1.0.0-rc.5(@arkenv/core@1.0.4(arktype@2.2.9))(arktype@2.2.9)(nitropack@2.13.5(oxc-parser@0.153.0)(rolldown@1.2.16)(srvx@1.0.8)(supports-color@10.2.2)(vite@8.3.5(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))(webpack@5.112.2(cssnano@9.9.0(postcss@8.5.32))(esbuild@0.28.2)(lightningcss@1.33.0)(postcss@8.5.32)(sharp@0.35.5(@types/node@26.6.6))))(nuxt@4.6.3(38b6ce57a41e2120eb74b6f184b0fea5))':
     dependencies:
       '@arkenv/build': 1.0.0-rc.4
       jiti: 2.7.0
       nuxt: 4.6.3(38b6ce57a41e2120eb74b6f184b0fea5)
     optionalDependencies:
-      '@arkenv/core': 1.0.0-rc.4(arktype@2.2.9)
+      '@arkenv/core': 1.0.4(arktype@2.2.9)
       arktype: 2.2.9
       nitropack: 2.13.5(oxc-parser@0.153.0)(rolldown@1.2.16)(srvx@1.0.8)(supports-color@10.2.2)(vite@8.3.5(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))(webpack@5.112.2(cssnano@9.9.0(postcss@8.5.32))(esbuild@0.28.2)(lightningcss@1.33.0)(postcss@8.5.32)(sharp@0.35.5(@types/node@26.6.6)))
 
